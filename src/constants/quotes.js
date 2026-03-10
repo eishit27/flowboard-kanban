@@ -1,0 +1,17 @@
+export const QUOTES = [
+  "Focus on progress, not perfection.",
+  "One task at a time. That's all it takes.",
+  "Deep work is the superpower of our era.",
+  "Done is better than perfect.",
+  "Small steps every day lead to big results.",
+  "Clarity comes from action, not thought.",
+  "The secret of getting ahead is getting started.",
+  "Your future self will thank you for today.",
+  "Eliminate the unnecessary, amplify the essential.",
+  "Ship it. Iterate. Improve.",
+  "Discipline is choosing between what you want now and what you want most.",
+  "Productivity is never an accident. It is always the result of commitment.",
+  "Work is not a punishment. It is a reward.",
+  "The key is not to prioritize what's on your schedule, but to schedule your priorities.",
+  "Great things are done by a series of small things brought together.",
+];
